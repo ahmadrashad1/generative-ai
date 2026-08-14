@@ -1,0 +1,42 @@
+2025-11-20 22:13:04 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-20 22:13:55 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 00:18:06 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 00:18:13 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 00:19:19 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 00:19:26 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 00:20:21 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 00:20:30 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 00:21:18 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 00:21:26 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 00:22:36 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 00:22:42 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 20:30:25 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 20:30:33 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 20:30:52 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 20:31:00 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 20:32:42 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 20:32:49 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 20:33:48 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 20:33:49 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 20:33:55 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 20:33:56 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 20:34:44 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 20:34:52 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 20:36:26 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 20:36:35 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-21 22:30:53 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 22:31:00 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-22 19:36:37 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 19:36:43 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-22 19:39:36 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 19:39:43 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-22 20:18:16 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 20:18:24 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-25 12:22:48 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-25 13:18:12 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-11-25 14:17:48 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-25 14:17:54 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-12-05 14:54:48 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-12-05 14:54:55 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32
+2025-12-17 16:00:52 | INFO | embedder | Loading text embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-12-17 16:00:59 | INFO | embedder | Loading vision-language model: sentence-transformers/clip-ViT-B-32

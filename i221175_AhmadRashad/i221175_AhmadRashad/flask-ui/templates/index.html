@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Face ↔ Sketch Converter</title>
+    <style>
+      body {
+        font-family: Arial;
+        background-color: #f0f0f0;
+        text-align: center;
+        margin-top: 100px;
+      }
+      input[type="file"] {
+        margin: 20px;
+      }
+      button {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🎨 Face ↔ Sketch Converter</h1>
+    <p>Available models (raw files): <a href="/models">View / Download</a></p>
+    <form method="post" action="/predict" enctype="multipart/form-data">
+      <input type="file" name="file" required /><br />
+      <div style="margin:10px">
+        {% for m in models %}
+          <label style="display:block; margin:6px">
+            <input type="radio" name="model" value="{{ m.key }}" {% if loop.first %}checked{% endif %} {% if not m.found or not m.loaded %}disabled{% endif %} />
+            {{ m.key }} ({{ m.filename }})
+            {% if not m.found %}
+              — <small style="color:#b00">Not found</small>
+            {% elif m.state_dict %}
+              — <small style="color:#d60">Found (state_dict) — needs model definition to run</small>
+            {% elif m.failed %}
+              — <small style="color:#b70">Found but failed to load</small>
+            {% elif not m.loaded %}
+              — <small style="color:#b70">Found but not loaded</small>
+            {% else %}
+              — <small style="color:#070">Available</small>
+            {% endif %}
+          </label>
+        {% endfor %}
+      </div>
+      <button type="submit">Convert</button>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Result</title>
+    <style>
+      body {
+        font-family: Arial;
+        background-color: #f8f9fa;
+        text-align: center;
+        margin-top: 50px;
+      }
+      img {
+        width: 300px;
+        margin: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px #aaa;
+      }
+      a {
+        display: inline-block;
+        margin-top: 20px;
+        text-decoration: none;
+        background: #007bff;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>🖼️ Conversion Result</h1>
+    <h3>{{ conversion_name if conversion_name is defined else '' }}</h3>
+    <div>
+      <img src="{{ input_image }}" alt="Input Image" />
+      <img src="{{ output_image }}" alt="Generated Image" />
+    </div>
+    <a href="/">Try another</a>
+  </body>
+</html>

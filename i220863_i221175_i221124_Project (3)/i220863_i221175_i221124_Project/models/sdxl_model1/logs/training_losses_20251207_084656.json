@@ -1,0 +1,178 @@
+{
+  "training_start": "2025-12-07T08:46:56.012783",
+  "config": {
+    "pretrained_model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "output_dir": "./OpenMoji_LoRA_model",
+    "instance_prompt": "generate an OPENMOJI of",
+    "validation_prompt": null,
+    "train_text_encoder": false,
+    "resolution": 256,
+    "batch_size": 1,
+    "learning_rate": 0.0001,
+    "num_train_epochs": 1,
+    "with_prior_preservation": false
+  },
+  "losses": [
+    {
+      "step": 1,
+      "epoch": 0,
+      "loss": 0.06938029825687408,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:20.877055"
+    },
+    {
+      "step": 2,
+      "epoch": 0,
+      "loss": 0.05422385036945343,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:22.386450"
+    },
+    {
+      "step": 3,
+      "epoch": 0,
+      "loss": 0.0991571843624115,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:23.846853"
+    },
+    {
+      "step": 4,
+      "epoch": 0,
+      "loss": 0.02138553373515606,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:25.338098"
+    },
+    {
+      "step": 5,
+      "epoch": 0,
+      "loss": 0.05495462566614151,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:26.804950"
+    },
+    {
+      "step": 6,
+      "epoch": 0,
+      "loss": 0.011096416041254997,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:28.258785"
+    },
+    {
+      "step": 7,
+      "epoch": 0,
+      "loss": 0.0366763211786747,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:29.794887"
+    },
+    {
+      "step": 8,
+      "epoch": 0,
+      "loss": 0.08680863678455353,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:31.261256"
+    },
+    {
+      "step": 9,
+      "epoch": 0,
+      "loss": 0.059562962502241135,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:32.725006"
+    },
+    {
+      "step": 10,
+      "epoch": 0,
+      "loss": 0.020569991320371628,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:34.192177"
+    },
+    {
+      "step": 11,
+      "epoch": 0,
+      "loss": 0.05087273567914963,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:35.638301"
+    },
+    {
+      "step": 12,
+      "epoch": 0,
+      "loss": 0.044553712010383606,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:37.118081"
+    },
+    {
+      "step": 13,
+      "epoch": 0,
+      "loss": 0.05617059767246246,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:39.142556"
+    },
+    {
+      "step": 14,
+      "epoch": 0,
+      "loss": 0.038343645632267,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:40.596213"
+    },
+    {
+      "step": 15,
+      "epoch": 0,
+      "loss": 0.02874596416950226,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:42.050040"
+    },
+    {
+      "step": 16,
+      "epoch": 0,
+      "loss": 0.011466816067695618,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:43.534956"
+    },
+    {
+      "step": 17,
+      "epoch": 0,
+      "loss": 0.08483769744634628,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:44.941394"
+    },
+    {
+      "step": 18,
+      "epoch": 0,
+      "loss": 0.04808948189020157,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:46.392331"
+    },
+    {
+      "step": 19,
+      "epoch": 0,
+      "loss": 0.034198008477687836,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:47.833664"
+    },
+    {
+      "step": 20,
+      "epoch": 0,
+      "loss": 0.016673699021339417,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:49.363980"
+    },
+    {
+      "step": 21,
+      "epoch": 0,
+      "loss": 0.04156346991658211,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:50.784106"
+    },
+    {
+      "step": 22,
+      "epoch": 0,
+      "loss": 0.008358417078852654,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:52.253806"
+    },
+    {
+      "step": 23,
+      "epoch": 0,
+      "loss": 0.031743887811899185,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:48:53.717065"
+    }
+  ]
+}

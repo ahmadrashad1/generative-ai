@@ -1,0 +1,348 @@
+2025-11-21 00:36:50 | INFO | data_loader | Processing 1. Annual Report 2023-24.pdf
+2025-11-21 20:30:24 | INFO | data_loader | Extracted 754 text chunks from 1. Annual Report 2023-24.pdf
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p1_img0.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img4.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img5.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img6.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img7.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img8.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img9.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img10.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p65_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p66_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:30:25 | INFO | data_loader | Extracted 14 images from 1. Annual Report 2023-24.pdf
+2025-11-21 20:31:08 | INFO | data_loader | Processing 1. Annual Report 2023-24.pdf
+2025-11-21 20:31:15 | INFO | data_loader | Extracted 754 text chunks from 1. Annual Report 2023-24.pdf
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p1_img0.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img4.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img5.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img6.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img7.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img8.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img9.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p59_img10.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p65_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | WARNING | data_loader | OCR failed for 1. Annual Report 2023-24_p66_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:15 | INFO | data_loader | Extracted 14 images from 1. Annual Report 2023-24.pdf
+2025-11-21 20:31:15 | INFO | data_loader | Processing 2. financials.pdf
+2025-11-21 20:31:17 | INFO | data_loader | Extracted 27 text chunks from 2. financials.pdf
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p1_img0.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p1_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p1_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p2_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p2_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p2_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p4_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p6_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p7_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p7_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p7_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p8_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p8_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p8_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p9_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p10_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p10_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p10_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p11_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p11_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p11_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p11_img3.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p11_img4.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p12_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p12_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p12_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p12_img3.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p13_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p13_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p13_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p13_img3.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p13_img4.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p13_img5.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p14_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p14_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p14_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p17_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p17_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p18_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p18_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p18_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p19_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p19_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p20_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p20_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p21_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p22_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p22_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p23_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p23_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p25_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p26_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p27_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p27_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p27_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p28_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p29_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p29_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p29_img2.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p30_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p31_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p32_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p32_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p33_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p34_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | WARNING | data_loader | OCR failed for 2. financials_p34_img1.jpeg: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:17 | INFO | data_loader | Extracted 66 images from 2. financials.pdf
+2025-11-21 20:31:17 | INFO | data_loader | Processing 3. FYP-Handbook-2023.pdf
+2025-11-21 20:31:51 | INFO | data_loader | Extracted 26 text chunks from 3. FYP-Handbook-2023.pdf
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p2_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p2_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p2_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p2_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p4_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p4_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p4_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p4_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p5_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p5_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p5_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p5_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p6_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p6_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:51 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p6_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p6_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p7_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p7_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p7_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p7_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p8_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p8_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p8_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p8_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p9_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p9_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p9_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p9_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p10_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p10_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p10_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p10_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p11_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p11_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p11_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p11_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p12_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p12_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p12_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p12_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:52 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p13_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p13_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p13_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p13_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p14_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p14_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p14_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p14_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p15_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p15_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p15_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p15_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p16_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p16_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p16_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p16_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p17_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p17_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p17_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p17_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p18_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p18_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:53 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p18_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p18_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p19_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p19_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p19_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p19_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p20_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p20_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p20_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p20_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p21_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p21_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p21_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p21_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p22_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p22_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p22_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p22_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p23_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p23_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p23_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p23_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p24_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p24_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:54 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p24_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p24_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p25_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p25_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p25_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p25_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p26_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p26_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p26_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p26_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p27_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p27_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p27_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p27_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p28_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p28_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p28_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p28_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p29_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p29_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p29_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p29_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p30_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p30_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p30_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:55 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p30_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p31_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p31_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p31_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p31_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p32_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p32_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p32_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p32_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p33_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p33_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p33_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p33_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p34_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p34_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p34_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p34_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p35_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p35_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p35_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p35_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:56 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p36_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p36_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p36_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p36_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p37_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p37_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p37_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p37_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p38_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p38_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p38_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p38_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p39_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p39_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p39_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p39_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p40_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p40_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p40_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p40_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p41_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p41_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p41_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p41_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p42_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p42_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:57 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p42_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p42_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p43_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p43_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p43_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p43_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p44_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p44_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p44_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p44_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p45_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p45_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p45_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p45_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p46_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p46_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p46_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p46_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p47_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p47_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p47_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p47_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p48_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p48_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p48_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:58 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p48_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p49_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p49_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p49_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p49_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p50_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p50_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p50_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p50_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p51_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p51_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p51_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p51_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p52_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p52_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p52_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p52_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p53_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p53_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p53_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p53_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p54_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p54_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:31:59 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p54_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p54_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p55_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p55_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p55_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p55_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p56_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p56_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p56_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p56_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p57_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p57_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p57_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p57_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p58_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p58_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p58_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p58_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p59_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p59_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:00 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p59_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p59_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p60_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p60_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p60_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p60_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p61_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p61_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p61_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p61_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p62_img0.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p62_img1.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p62_img2.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p62_img3.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p62_img4.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | WARNING | data_loader | OCR failed for 3. FYP-Handbook-2023_p62_img5.png: tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-11-21 20:32:01 | INFO | data_loader | Extracted 242 images from 3. FYP-Handbook-2023.pdf

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+# Env / secrets
+.env
+*.env
+!.env.example
+kaggle.json
+*.pem
+*.key
+
+# Files exceeding GitHub's 100MB limit
+gen-ai_semester_project/models-20251207T184223Z-1-001.zip
+genai_semester_project/i220863_i221175_i221124_Project (2).zip
+
+# OS
+.DS_Store
+Thumbs.db

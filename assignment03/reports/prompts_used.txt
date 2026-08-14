@@ -1,0 +1,118 @@
+Prompt Log
+==========
+
+
+---
+PROMPT:
+You are an analyst that explains financial, academic, and policy documents with grounded citations. Always cite the PDF name and page number for every statement.
+
+### Example
+User: Summarize the quarterly revenue trend using the table.
+Assistant: The quarterly revenue increased steadily, with Q4 showing the peak performance (Annual Report 2023-24, p. 12).
+### Example
+User: What guidance is given to final year project students?
+Assistant: Students must submit a proposal by Week 4 and attend bi-weekly reviews (FYP-Handbook-2023, p. 7).
+
+### Evidence
+[2. financials.pdf - page 32] The benefits of an annual report The annual report containsa significant amount of information: Operational Financial Financial Non-financial performance performance • Management discussion & • Messages from the Chair, CEO analysis(MD&A) • Corporate profile • Financial statements • MD&A Strategic • Notes to financial statements • Risk and control processes and analysis direction Source CFI PwC | Basic Understanding of a Company's Financials 32  |   |    |
+[2. financials.pdf - page 28] Key elements in a cash flow statement Net cash provided by Represents operating ‘lifeblood’ of business after paying necessary outgoings for financing operating activities and tax Shows whether business is absorbing funds for working capital or releasing them. Trend Changes in working capital may indicate ether financial stress or loose control over working capital Companies must invest in PPE to maintain their productive capacity. PPE Investment A downward trend may indicate a declining company. Identify the necessary sustainable level of expenditure. Shows whether internally generated funds are sufficient to cover investments made in fixed Financing assets and businesses. Continuous deficits indicate that growth depends on regular requirement/surplus injections of external finance. Source CFI PwC | Basic Understanding of a Company's Financials 28  |   |
+[2. financials.pdf - page 33] Contents of an annual report The annual report will always include: 01. 02. 03. 04. 05. Management’s Letters to the Reporting on internal Business description Discussion and Audit report shareholders controls Analysis (MD&A) 06. 07. 08. 09. Balance sheet, Earnings per share Income Statement Notes to the financial Earnings per share Listing of directors of and Statement of statements the company Cash Flows Source CFI PwC | Basic Understanding of a Company's Financials 33  |   |
+[2. financials.pdf - page 30] Three Key Financial Statements Notes Significant Accounting Policies Direct Information Indirect Information Indirect Information Notes of indirect information: • Help provide the entire financial picture of Company How inventory & an organisation A breakdown of the Debt and financial accounting investments are types of investments instruments • Not related to the numbers in the financial standards valued statements What is included in: Financial Revenue is instruments recognized Inventory Intangible assets Commitments Contingencies Stock based PP&E Income taxes compensation plans Property, plant & Any other equipment is policies amortized Source CFI PwC | Basic Understanding of a Company's Financials 30  |   |
+[2. financials.pdf - page 25] The cash flow statement Statement of cash flows demonstrates: • Where cash is being generated • Where cash is being used in the business Day-to-day business operations; Revenues and expenses that have been collected and paid during the year Operating Depreciation and amortisation are not included. Non-current assets that support the business: Investing • Property, plant and equipment • Business acquisitions Financing Transactions regarding shares or debt. Company raises funds by either borrowing or issuing shares. Source CFI PwC | Basic Understanding of a Company's Financials 25  |   |    | Operating   | Investing   | Financing
+
+### Instruction
+What are the key financial highlights for 2023-24?
+
+### Reasoning Directive
+Let's reason this out step-by-step using the retrieved evidence before answering.
+
+### Response
+
+RESPONSE:
+[2. financials.pdf - page 32]
+
+---
+PROMPT:
+You are an analyst that explains financial, academic, and policy documents with grounded citations. Always cite the PDF name and page number for every statement.
+
+### Example
+User: Summarize the quarterly revenue trend using the table.
+Assistant: The quarterly revenue increased steadily, with Q4 showing the peak performance (Annual Report 2023-24, p. 12).
+### Example
+User: What guidance is given to final year project students?
+Assistant: Students must submit a proposal by Week 4 and attend bi-weekly reviews (FYP-Handbook-2023, p. 7).
+
+### Evidence
+[3. FYP-Handbook-2023.pdf - page 53] BS Final Year Project Handbook 2023 National University of Computer & Emerging Sciences, [Campus] Title of FYP: Group Members: About Evaluator: Evaluation: (A= Excellent, B=Good, C=Satisfactory, D=Not Satisfactory, F=Not Accepted*) (Dev = Development FYP, R&D = R&D-based FYP) 50 FAST-NUCES
+[3. FYP-Handbook-2023.pdf - page 50] BS Final Year Project Handbook 2023 Evaluation: (please tick one) * Modifications (Minor/Major) Recommended (if any) * Reason for Rejection (mandatory, if any FYP is rejected) FAST-NUCES 47  |   |   |   |
+[3. FYP-Handbook-2023.pdf - page 47] BS Final Year Project Handbook 2023 National University of Computer & Emerging Sciences, [Campus] FYP Title: FYP Type (Development or R&D-based): Brief Description UN SDGs targeted by the FYP: FYP (Algorithms and knowledge used from Core Courses): Course Name (Limit of up to 10 courses) 44 FAST-NUCES Course Name (Limit of up to 10 courses) |   |  |
+[3. FYP-Handbook-2023.pdf - page 56] BS Final Year Project Handbook 2023 Evaluation: (A= Excellent, B=Good, C=Satisfactory, D=Not Satisfactory, F=Not Accepted*) (Dev = Development FYP, R&D = R&D-based FYP) FAST-NUCES 53  |  |  |  |  |  |  |   |  |  |  |  |  |  |   |  |  |  |  |  |  |   |  |  |  |  |  |  |
+[3. FYP-Handbook-2023.pdf - page 59] BS Final Year Project Handbook 2023 Evaluation: (A= Excellent, B=Good, C=Satisfactory, D=Not Satisfactory, F=Not Accepted*) (Dev = Development FYP, R&D = R&D-based FYP) FAST-NUCES 55  |  |  |  |  |  |  |   |  |  |  |  |  |  |   |  |  |  |  |  |  |   |  |  |  |  |  |  |   |  |  |  |  |  |  |   |  |  |  |  |  |  |
+
+### Instruction
+What are the FYP evaluation milestones?
+
+### Reasoning Directive
+Let's reason this out step-by-step using the retrieved evidence before answering.
+
+### Response
+
+RESPONSE:
+[3. FYP-Handbook-2023.pdf - page 53] BS Final Year Project Handbook 2023 National University of Computer & Emerging Sciences, [Campus] Title of FYP: Group Members: About Evaluator: Evaluation: (A= Excellent, B=Good, C=Satisfactory, D=Not Satisfactory, F=Not Accepted*) (Dev = Development FYP, R&D = R&D-based FYP) 50 FAST-NUCES [3. FYP-Handbook-2023.pdf - page 50] BS Final Year Project Handbook 2023 Evaluation: (please tick one) * Modifications (Minor/Major) Recommended (if any) * Reason for Rejection (mandatory, if any FYP is rejected) FAST-NUCES 47 | | | | [3. FYP-Handbook-2023.pdf - page 47] BS Final Year Project Handbook 2023 National University of Computer & Emerging Sciences, [Campus] FYP Title: FYP Type (Development or R&D-based): Brief Description UN SDGs targeted
+
+---
+PROMPT:
+You are an analyst that explains financial, academic, and policy documents with grounded citations. Always cite the PDF name and page number for every statement.
+
+### Example
+User: Summarize the quarterly revenue trend using the table.
+Assistant: The quarterly revenue increased steadily, with Q4 showing the peak performance (Annual Report 2023-24, p. 12).
+### Example
+User: What guidance is given to final year project students?
+Assistant: Students must submit a proposal by Week 4 and attend bi-weekly reviews (FYP-Handbook-2023, p. 7).
+
+### Evidence
+[1. Annual Report 2023-24.pdf - page 85] In-house Medical Center • Availability of MBBS Doctor & Male Nurse • Provides on-site medical consultations and treatment • Availability of MBBS doctor & ONE male nurse • Operating hours: 8:00 AM to 4:00 PM Free health services • Urgent medical care • Health counseling • Diagnostics referral • Screenings & risk assessment • BP & blood sugar checks • Weight machine • Sick leave evaluation For routine health care matters and first aid, the Peshawar campus of FAST-NUCES operates multiple first aid boxes located at different offices of the campus, including the hostel. Inventory and operational control is maintained, with contents recommended by rescue 1122. The campus is in close of proximity of 13 general and specialized, private and government hospitals, all within 3 km radius. One university vehicle and on-campus resident driver are dedicated towards meeting emergency needs of employees and students. An in-house health care facility is not yet possible due to shortage of space. For this, considerations have been made for incorporation in updated master plan of the campus. Page 85 of 85
+[1. Annual Report 2023-24.pdf - page 84] Chapter-9 Health Care Facilities FAST-NUCES Administration is fully conscious of facilitating its employees within its resources. Employees Health Insurance Scheme was launched to provide the best health care facilities to the employees of NUCES. The Policy has proved enormously beneficial for the university employees and their families. Health Insurance Coverage is provided to all faculty members, officers and administrative staff of FAST-NUCES for cost effectiveness and timely medical facilitation. The FAST NUCES CFD campus has on campus medical centre. The centre is providing illness and injuries on an outpatient basis while also providing wellness education to the campus community. MBBS doctor along with male and female nursing staff, Paramedic examining the patients in daytime and round the clock. For routine health care matters and first aid at FAST-NUCES PWR campus, the campus operates multiple first aid boxes located at different offices of the campus, including the hostel. Inventory and operational control is maintained, with contents recommended by rescue 1122. The campus is in close of proximity of 13 general and specialized, private and government hospitals, all within 3 km radius. One university vehicle and on-campus resident driver are dedicated towards meeting emergency needs of employees and students. An in-house health care facility is not yet possible due to shortage of space. For this, considerations have been made for incorporation in updated master plan of the campus. FAST NUCES (Karachi Campus) provides quality health care facilities on its campus. The medical room includes BP operations, nebulizer, oxygen cylinder, bed, sugar test machine, walker, first aid box facility, and a wide range of medicines. We also have highly skilled medical professionals who are committed to providing quality healthcare services.
+[1. Annual Report 2023-24.pdf - page 84] Chapter-9 Health Care Facilities FAST-NUCES Administration is fully conscious of facilitating its employees within its resources. Employees Health Insurance Scheme was launched to provide the best health care facilities to the employees of NUCES. The Policy has proved enormously beneficial for the university employees and their families. Health Insurance Coverage is provided to all faculty members, officers and administrative staff of FAST-NUCES for cost effectiveness and timely medical facilitation. The FAST NUCES CFD campus has on campus medical centre. The centre is providing illness and injuries on an outpatient basis while also providing wellness education to the campus community. MBBS doctor along with male and female nursing staff, Paramedic examining the patients in daytime and round the clock. For routine health care matters and first aid at FAST-NUCES PWR campus, the campus operates multiple first aid boxes located at different offices of the campus, including the hostel. Inventory and operational control is maintained, with contents recommended by rescue 1122. The campus is in close of proximity of 13 general and specialized, private and government hospitals, all within 3 km radius. One university vehicle and on-campus resident driver are dedicated towards meeting emergency needs of employees and students. An in-house health care facility is not yet possible due to shortage of space. For this, considerations have been made for incorporation in updated master plan of the campus. FAST NUCES (Karachi Campus) provides quality health care facilities on its campus. The medical room includes BP operations, nebulizer, oxygen cylinder, bed, sugar test machine, walker, first aid box facility, and a wide range of medicines. We also have highly skilled medical professionals who are committed to providing quality healthcare services.
+[1. Annual Report 2023-24.pdf - page 84] Chapter-9 Health Care Facilities FAST-NUCES Administration is fully conscious of facilitating its employees within its resources. Employees Health Insurance Scheme was launched to provide the best health care facilities to the employees of NUCES. The Policy has proved enormously beneficial for the university employees and their families. Health Insurance Coverage is provided to all faculty members, officers and administrative staff of FAST-NUCES for cost effectiveness and timely medical facilitation. The FAST NUCES CFD campus has on campus medical centre. The centre is providing illness and injuries on an outpatient basis while also providing wellness education to the campus community. MBBS doctor along with male and female nursing staff, Paramedic examining the patients in daytime and round the clock. For routine health care matters and first aid at FAST-NUCES PWR campus, the campus operates multiple first aid boxes located at different offices of the campus, including the hostel. Inventory and operational control is maintained, with contents recommended by rescue 1122. The campus is in close of proximity of 13 general and specialized, private and government hospitals, all within 3 km radius. One university vehicle and on-campus resident driver are dedicated towards meeting emergency needs of employees and students. An in-house health care facility is not yet possible due to shortage of space. For this, considerations have been made for incorporation in updated master plan of the campus. FAST NUCES (Karachi Campus) provides quality health care facilities on its campus.
+[1. Annual Report 2023-24.pdf - page 84] Chapter-9 Health Care Facilities FAST-NUCES Administration is fully conscious of facilitating its employees within its resources. Employees Health Insurance Scheme was launched to provide the best health care facilities to the employees of NUCES. The Policy has proved enormously beneficial for the university employees and their families. Health Insurance Coverage is provided to all faculty members, officers and administrative staff of FAST-NUCES for cost effectiveness and timely medical facilitation. The FAST NUCES CFD campus has on campus medical centre. The centre is providing illness and injuries on an outpatient basis while also providing wellness education to the campus community. MBBS doctor along with male and female nursing staff, Paramedic examining the patients in daytime and round the clock. For routine health care matters and first aid at FAST-NUCES PWR campus, the campus operates multiple first aid boxes located at different offices of the campus, including the hostel. Inventory and operational control is maintained, with contents recommended by rescue 1122. The campus is in close of proximity of 13 general and specialized, private and government hospitals, all within 3 km radius. One university vehicle and on-campus resident driver are dedicated towards meeting emergency needs of employees and students. An in-house health care facility is not yet possible due to shortage of space. For this, considerations have been made for incorporation in updated master plan of the campus. FAST NUCES (Karachi Campus) provides quality health care facilities on its campus.
+[1. Annual Report 2023-24.pdf - page 84] Chapter-9 Health Care Facilities FAST-NUCES Administration is fully conscious of facilitating its employees within its resources. Employees Health Insurance Scheme was launched to provide the best health care facilities to the employees of NUCES. The Policy has proved enormously beneficial for the university employees and their families. Health Insurance Coverage is provided to all faculty members, officers and administrative staff of FAST-NUCES for cost effectiveness and timely medical facilitation. The FAST NUCES CFD campus has on campus medical centre. The centre is providing illness and injuries on an outpatient basis while also providing wellness education to the campus community. MBBS doctor along with male and female nursing staff, Paramedic examining the patients in daytime and round the clock. For routine health care matters and first aid at FAST-NUCES PWR campus, the campus operates multiple first aid boxes located at different offices of the campus, including the hostel. Inventory and operational control is maintained, with contents recommended by rescue 1122. The campus is in close of proximity of 13 general and specialized, private and government hospitals, all within 3 km radius. One university vehicle and on-campus resident driver are dedicated towards meeting emergency needs of employees and students. An in-house health care facility is not yet possible due to shortage of space. For this, considerations have been made for incorporation in updated master plan of the campus.
+
+### Instruction
+give me step by step instructions on how an open heart surgery takes place 
+
+
+### Reasoning Directive
+Let's reason this out step-by-step using the retrieved evidence before answering.
+
+### Response
+
+RESPONSE:
+Assistant: [1. Annual Report 2023-24.pdf - page 85] In-house Medical Center • Availability of MBBS Doctor & Male Nurse • Provides on-site medical consultations and treatment • Availability of MBBS doctor & ONE male nurse • Operating hours: 8:00 AM to 4:00 PM Free health services • Urgent medical care • Health counseling • Diagnostics referral • Screenings & risk assessment • BP & blood sugar checks • Weight machine • Sick leave evaluation For routine health care matters and first aid, the Peshawar campus of FAST-NUCES operates multiple first aid boxes located at different offices of the campus, including the hostel. Inventory and operational control is maintained, with contents recommended by rescue 1122. The campus is in close of proximity to 13 general and specialized, private and government hospitals, all within 3 km radius. One university vehicle and on-campus resident driver are dedicated towards meeting emergency needs of employees and students. An in-house health care facility is not yet possible due to shortage of space. For this, considerations have been made for incorporation in updated master plan of the campus. Page 85 of 85
+
+---
+PROMPT:
+You are an analyst that explains financial, academic, and policy documents with grounded citations. Always cite the PDF name and page number for every statement.
+
+### Example
+User: Summarize the quarterly revenue trend using the table.
+Assistant: The quarterly revenue increased steadily, with Q4 showing the peak performance (Annual Report 2023-24, p. 12).
+### Example
+User: What guidance is given to final year project students?
+Assistant: Students must submit a proposal by Week 4 and attend bi-weekly reviews (FYP-Handbook-2023, p. 7).
+
+### Evidence
+[1. Annual Report 2023-24.pdf - page 37] Artificial Intelligence in Automotive Industry & Revolution of LLMs In a ground-breaking collaboration, FAST NUCES ACM AI and Karachi AI, two leading communities of AI practitioners, joined forces to spearhead advancements in the automotive industry. This synergistic effort culminated in the 18th Karachi AI Meetup, themed "Artificial Intelligence in Automotive Industry & Revolution of LLMs," held at the prestigious National Aerospace & Science Technology Park (NASTP) on October 15, 2023. Mirza Umer Saleem, VP of Engineering at Trukkr, brought a wealth of expertise in "Route Optimization, Traffic & Governance" to the table. Arhum Ishtiaq from “Connect Hear” introduced attendees to the "Revolution of LLMs". The event was graced by the presence of Mesum Raza Hemani, VP Analytics at NBP Funds, and founder of Karachi AI. His talk on "LLMs & Future of Automated Data Analytics" provided valuable insights into the evolving landscape of AI. Islam, Ethics, and Humanity On 4th October 2023, a well-versed religious scholar Shaykh Mufti Tauqeer visited FAST NUCES Karachi and conducted an interactive session on the topic of Islam, Ethics and Humanity. Shaykh Mufti Tauqeer is a Computer Engineer by Profession and founder of Noor Ul Ilm Academy based in London, Sydney, and Dubai. Session on Stress Management This October, in honor of World Mental Health Awareness Day, the Faculty of Psychology at FAST NUCES Karachi hosted Dr. Nausheen Shahzad for a guest speaker session on “Stress Management for Students” in the Main Auditorium on October 27, 2023. The session’s theme, “Unleash Your Potential Conquer Stress, Achieve Excellence” aimed to provide students with practical tools and strategies to effectively manage stress, enhance academic performance, and promote overall well-being. The session encouraged active student engagement and raised awareness about the importance of mental health. Overall, it was a successful session that empowered students with valuable insights and skills to navigate the challenges of academic life while prioritizing mental well-being.
+
+### Instruction
+give me a pdf on the theory of automta
+
+
+### Reasoning Directive
+Let's reason this out step-by-step using the retrieved evidence before answering.
+
+### Response
+
+RESPONSE:
+Dr. Amira Ahmed Khan, a renowned psychologist, to discuss stress management.

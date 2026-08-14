@@ -1,0 +1,90 @@
+{
+  "training_start": "2025-12-07T08:49:31.526511",
+  "config": {
+    "pretrained_model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "output_dir": "./OpenMoji_LoRA_model",
+    "instance_prompt": "generate an OPENMOJI of",
+    "validation_prompt": null,
+    "train_text_encoder": false,
+    "resolution": 256,
+    "batch_size": 1,
+    "learning_rate": 0.0001,
+    "num_train_epochs": 1,
+    "with_prior_preservation": false
+  },
+  "losses": [
+    {
+      "step": 1,
+      "epoch": 0,
+      "loss": 0.028131993487477303,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:50:47.878930"
+    },
+    {
+      "step": 2,
+      "epoch": 0,
+      "loss": 0.006282696966081858,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:50:49.434239"
+    },
+    {
+      "step": 3,
+      "epoch": 0,
+      "loss": 0.03080287203192711,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:50:50.888445"
+    },
+    {
+      "step": 4,
+      "epoch": 0,
+      "loss": 0.009764865040779114,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:50:52.397180"
+    },
+    {
+      "step": 5,
+      "epoch": 0,
+      "loss": 0.04306992143392563,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:50:53.852883"
+    },
+    {
+      "step": 6,
+      "epoch": 0,
+      "loss": 0.06423594057559967,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:50:55.317312"
+    },
+    {
+      "step": 7,
+      "epoch": 0,
+      "loss": 0.017361102625727654,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:50:56.798277"
+    },
+    {
+      "step": 8,
+      "epoch": 0,
+      "loss": 0.005492227617651224,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:50:58.282127"
+    },
+    {
+      "step": 9,
+      "epoch": 0,
+      "loss": 0.07125675678253174,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:50:59.796240"
+    },
+    {
+      "step": 10,
+      "epoch": 0,
+      "loss": 0.042338792234659195,
+      "learning_rate": 0.0001,
+      "timestamp": "2025-12-07T08:51:01.282515"
+    }
+  ],
+  "training_end": "2025-12-07T08:51:35.433562",
+  "total_steps": 10,
+  "final_epoch": 1
+}

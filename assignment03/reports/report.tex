@@ -1,0 +1,124 @@
+\documentclass[runningheads]{llncs}
+
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{amsmath}
+
+\title{Multimodal Retrieval-Augmented Generation System for Financial and Academic Documents}
+\author{Your Name}
+\institute{Department of Computer Science \\ University Name \\ \email{you@example.com}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This report documents the design and implementation of a multimodal Retrieval-Augmented Generation (RAG) pipeline constructed on top of the provided financial and academic PDF corpus. We describe the ingestion, chunking, embedding, retrieval, generation, and evaluation components, highlighting prompt engineering strategies such as Chain-of-Thought and Few-shot prompting for improved reasoning.
+\end{abstract}
+
+\section{Introduction}
+This technical report documents two implemented tasks for the course assignment:
+\begin{itemize}
+	\item Task 1: A Multimodal Retrieval-Augmented Generation (RAG) system for financial and academic PDF documents. The system ingests PDFs, extracts text and images, builds vector indices, and answers user queries with evidence-grounded LLM responses.
+	\item Task 2: A Semantic Product Search and Ranking pipeline that trains and serves models to rank products given natural language queries using multiple embedding strategies (TF-IDF, Word2Vec, BERT).
+\end{itemize}
+We describe implementation details, training and evaluation, deployment as Streamlit web applications, and provide reproducible artifacts and prompts.
+
+\section{System Architecture}
+The system is split into two related projects in the repository: a multimodal RAG pipeline (Task 1) under the top-level `src/` directory and a semantic product ranking project (Task 2) under `task2/`.
+
+\subsection{Task 1: Multimodal RAG}
+The RAG pipeline components are:
+\begin{itemize}
+	\item PDF ingestion and chunking: `src/chunker.py` and `src/data_loader.py` implement PDF text extraction and chunk creation. Each chunk carries metadata (source, page number, chunk id).
+	\item OCR for images: image regions are extracted and OCRed to produce `ocr_text` when relevant.
+	\item Embedding: text and image encoders are implemented in `src/embedder.py`. Sentence-transformers models are used for text; CLIP-style encoders are used for images.
+	\item Vector storage: FAISS indices are built and saved under `artifacts/indices/` using `src/vector_store.py`.
+	\item Retriever + Generator: `src/retriever.py` and `src/generator.py` implement retrieval and answer generation. The generator supports prompt strategies (Chain-of-Thought, few-shot, zero-shot) and logs all prompts to `reports/prompt_log.txt`.
+	\item User interface: a Streamlit UI in `src/ui/app.py` that allows text/image queries and shows retrieved evidence and generated answers.
+\end{itemize}
+
+\subsection{Task 2: Semantic Product Search}
+Task 2 implements an end-to-end ranking pipeline located in `task2/` with the following components:
+\begin{itemize}
+	\item Data loading and preprocessing: `task2/src/data_loader.py` and `task2/src/preprocessing.py` combine product title and description, lowercase, remove stop words, and lemmatize.
+	\item Embeddings: `task2/src/embeddings.py` supports TF-IDF (`sklearn`), Word2Vec (`gensim`), and BERT via `sentence-transformers` (lazy-loaded).
+	\item Ranker models: `task2/src/model.py` contains `DenseRanker` (for TF-IDF/Word2Vec) and `SiameseBERTRanker` (for BERT).
+	\item Trainer and evaluation: `task2/src/trainer.py` and `task2/src/metrics.py` handle training, early stopping, and ranking metrics (NDCG@K, MAP, Precision@K, Recall@K, F1@K).
+	\item Web UI: a Streamlit app `task2/web_app/app.py` serves queries, precomputes product embeddings, and ranks products. The app loads saved embedding artifacts (`models/tfidf_vectorizer.pkl`, `models/word2vec.model`) and model checkpoints (`models/ranking_model_*.pth`).
+\end{itemize}
+
+\section{Implementation Details}
+This section explains important implementation choices and how components were integrated.
+
+\subsection{Preprocessing}
+Text is lowercased, special characters removed, tokenized, stop words removed, and lemmatized using NLTK. The `TextPreprocessor` class centralizes this pipeline and is reused across both tasks to ensure consistent normalization.
+
+\subsection{Embeddings}
+\begin{itemize}
+	\item TF-IDF: `TfidfVectorizer` with configurable `max_features` (default 5000) and n-grams (1--2). The vectorizer is saved via `pickle` after training to `models/tfidf_vectorizer.pkl` so the web app can load the exact object for inference.
+	\item Word2Vec: `gensim.models.Word2Vec` trained on product texts; sentence embeddings are produced by averaging per-token vectors. The trained model is saved to `models/word2vec.model`.
+	\item BERT: `sentence-transformers/all-MiniLM-L6-v2` is used for embedding sentences. The BERT embedder is lazy-loaded to avoid importing heavy transformer packages when not needed.
+\end{itemize}
+
+\subsection{Ranking Models}
+\begin{itemize}
+	\item DenseRanker: concatenates query and product embeddings and passes through MLP layers with ReLU and dropout. Output is a scalar relevance score.
+	\item SiameseBERTRanker: applies shared MLP layers to query and product embeddings, combines via element-wise multiplication, and outputs a scalar score. This design keeps the model compact and efficient for BERT-level embeddings.
+\end{itemize}
+
+\subsection{Training and Artifacts}
+Training scripts are in `train.py` (Task 2). After training, the following artifacts are saved under `task2/models/`:
+\begin{itemize}
+	\item `ranking_model_tfidf.pth`
+	\item `ranking_model_word2vec.pth`
+	\item `tfidf_vectorizer.pkl`
+	\item `word2vec.model`
+\end{itemize}
+The Streamlit app prefers to load these artifacts; if missing it falls back to fitting on the product catalog (slower and may result in different embedding dims).
+
+\section{Prompt Engineering}
+Prompt engineering was an important part of Task 1. A `PromptBuilder` constructs prompts using a system message, optional few-shot examples, and retrieved evidence. Prompts and model responses are logged to `reports/prompt_log.txt` for reproducibility.
+
+Representative prompting strategies included:
+\begin{itemize}
+	\item Chain-of-Thought (CoT): ask the model to "reason step-by-step" over retrieved evidence before providing a concise answer. This improves multi-hop reasoning and extractive summarization.
+	\item Few-shot prompting: include 2-3 example Q/A pairs demonstrating how to cite evidence (PDF name and page). Useful when the model should follow a strict output template.
+	\item Zero-shot prompting: direct instruction without examples; used for quick responses where few-shot examples are unnecessary.
+\end{itemize}
+
+All prompts used during evaluation are available in `reports/prompts_used.txt` (plain text) which accompanies this LaTeX source.
+
+\section{Evaluation}
+We evaluated the ranking models using standard ranking metrics. For Task 2 we compute NDCG@K, Precision@K, Recall@K, F1@K and MAP. Example results for models trained on the sample dataset (development run) are saved in `task2/reports/`:
+\begin{itemize}
+	\item `evaluation_results_tfidf.txt`
+	\item `evaluation_results_word2vec.txt`
+\end{itemize}
+
+Figures: training and validation loss curves for TF-IDF and Word2Vec models are available in `task2/visualizations/` and can be included when compiling the PDF.
+\begin{figure}[h]
+	\centering
+	\includegraphics[width=0.8\textwidth]{../task2/visualizations/training_curves_tfidf.png}
+	\caption{TF-IDF model training and validation loss}
+\end{figure}
+
+\begin{figure}[h]
+	\centering
+	\includegraphics[width=0.8\textwidth]{../task2/visualizations/training_curves_word2vec.png}
+	\caption{Word2Vec model training and validation loss}
+\end{figure}
+
+\section{Conclusion}
+We implemented two working systems and deployed them as Streamlit web applications. Key achievements:
+\begin{itemize}
+	\item A multimodal RAG pipeline capable of indexing and retrieving text and image evidence and generating grounded answers with prompt strategy controls.
+	\item A semantic product ranking pipeline supporting TF-IDF, Word2Vec and BERT embeddings, with saved artifacts for reproducible inference and an interactive UI for live queries.
+\end{itemize}
+
+Limitations and future work: train BERT ranker on the full Amazon Shopping Queries dataset for production-quality results; improve OCR accuracy for charts and tables; add human-in-the-loop evaluation for generative outputs.
+
+\bibliographystyle{splncs04}
+\bibliography{references}
+
+\end{document}

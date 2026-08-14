@@ -1,0 +1,21 @@
+1. "I want to build a text-to-icon generator using diffusion models. Explain the architecture and steps I need to follow for LoRA fine-tuning on Stable Diffusion 1.5."
+
+2. "Provide a step-by-step Python code for loading multiple LoRA weights for SD 1.5 and SDXL, performing inference with a given prompt, and saving the generated images."
+
+3. "How do I mount Google Drive in Colab and load zip files of LoRA models from there for Stable Diffusion inference?"
+
+4. "Suggest an optimal way to organize training logs for multiple LoRA models and generate comparative training graphs."
+
+5. "Write a Python script to compute CLIP accuracy and FID scores for generated emoji images, given a set of prompts and the OpenMoji dataset."
+
+6. "I want to generate a research report and plots comparing SD 1.5 and SDXL LoRA fine-tuning results. Suggest code to read logs, parse losses, and plot them in a single figure."
+
+7. "Provide prompts for text-to-icon generation covering categories like emotions, animals, objects, food, activities, and abstract symbols suitable for evaluation."
+
+8. "Explain how to handle size mismatch errors when loading LoRA weights trained on a different UNet version in Stable Diffusion pipelines."
+
+9. "Give me Python code to unzip multiple model zip files from a directory and load them automatically into SD 1.5 or SDXL pipelines."
+
+10. "Write instructions for a LaTeX report in LNCS format summarizing my text-to-icon generator project, including architecture diagrams, training setup, results, and evaluation metrics."
+
+11. "How can I submit the project with three components: code, research paper, and a prompt file, following the course instructions?"

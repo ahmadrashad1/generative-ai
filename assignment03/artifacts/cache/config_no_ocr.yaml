@@ -1,0 +1,36 @@
+paths:
+  raw_data_dir: Data/Data
+  processed_dir: artifacts/chunks
+  image_dir: artifacts/images
+  cache_dir: artifacts/cache
+  index_dir: artifacts/indices
+  logs_dir: logs
+  prompt_log: reports/prompt_log.txt
+embeddings:
+  text_model: sentence-transformers/all-MiniLM-L6-v2
+  vision_model: sentence-transformers/clip-ViT-B-32
+retrieval:
+  text_top_k: 5
+  image_top_k: 4
+  hybrid_weight: 0.6
+chunking:
+  max_tokens: 220
+  overlap: 40
+  min_chars: 200
+  sentence_tokenizer: punkt
+pdf_processing:
+  dpi: 300
+  enable_ocr: false
+  languages: eng
+llm:
+  model_name: google/flan-t5-large
+  max_new_tokens: 256
+  temperature: 0.2
+  chain_of_thought: true
+ui:
+  host: 0.0.0.0
+  port: 8501
+  enable_image_upload: true
+visualization:
+  sample_size: 500
+  random_state: 42

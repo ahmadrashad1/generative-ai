@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenMoji Icon Generator | Professional AI-Powered Icon Creation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --secondary: #8b5cf6;
+            --accent: #ec4899;
+            --background: #0f172a;
+            --surface: #1e293b;
+            --surface-light: #334155;
+            --text-primary: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --border: #475569;
+            --success: #10b981;
+            --error: #ef4444;
+            --shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+            --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, var(--background) 0%, #1a1f35 100%);
+            color: var(--text-primary);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        nav .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .logo::before {
+            content: "🎨";
+            font-size: 2rem;
+        }
+
+        .status-indicator {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--surface);
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            font-size: 0.875rem;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--success);
+            animation: pulse 2s infinite;
+        }
+
+        .status-dot.loading {
+            background: #f59e0b;
+            animation: pulse 1s infinite;
+        }
+
+        .status-dot.error {
+            background: var(--error);
+            animation: none;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            margin-bottom: 4rem;
+            animation: fadeInDown 0.6s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        /* Main Content Grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+            align-items: start;
+        }
+
+        /* Form Section */
+        .form-section {
+            background: linear-gradient(135deg, var(--surface) 0%, rgba(148, 51, 234, 0.1) 100%);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.5rem;
+            backdrop-filter: blur(10px);
+            animation: fadeInLeft 0.6s ease-out;
+        }
+
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .form-group {
+            margin-bottom: 1.75rem;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+
+        label .info {
+            color: var(--text-secondary);
+            font-weight: 400;
+            font-size: 0.85rem;
+            margin-left: 0.5rem;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 0.875rem 1.25rem;
+            background: var(--surface);
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        textarea {
+            min-height: 120px;
+        }
+
+        select {
+            min-height: auto;
+            padding: 0.75rem 1.25rem;
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23cbd5e1' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            padding-right: 2.5rem;
+        }
+
+        input[type="text"]:focus,
+        input[type="number"]:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: var(--primary);
+            background-color: rgba(99, 102, 241, 0.1);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+
+        select:focus {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236366f1' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+        }
+
+        input[type="text"]::placeholder,
+        textarea::placeholder {
+            color: var(--text-secondary);
+        }
+
+        .slider-group {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        input[type="range"] {
+            flex: 1;
+            height: 6px;
+            border-radius: 3px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            outline: none;
+            -webkit-appearance: none;
+            appearance: none;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--primary);
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(99, 102, 241, 0.4);
+            transition: all 0.2s ease;
+        }
+
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.2);
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.6);
+        }
+
+        input[type="range"]::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--primary);
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 2px 8px rgba(99, 102, 241, 0.4);
+            transition: all 0.2s ease;
+        }
+
+        .slider-value {
+            min-width: 60px;
+            text-align: right;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+
+        /* Buttons */
+        .button-group {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        button {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            flex: 1;
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-secondary {
+            background: var(--surface);
+            color: var(--text-primary);
+            border: 2px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--primary);
+            background: rgba(99, 102, 241, 0.1);
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            animation: fadeInRight 0.6s ease-out;
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .gallery-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            background: var(--surface);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .gallery-item:hover {
+            border-color: var(--primary);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(99, 102, 241, 0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-placeholder {
+            text-align: center;
+            color: var(--text-secondary);
+        }
+
+        .gallery-placeholder::before {
+            content: "🎨";
+            display: block;
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+
+        .loading-indicator {
+            display: none;
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+        }
+
+        .loading-indicator.active {
+            display: flex;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 3px solid rgba(99, 102, 241, 0.3);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Download Button */
+        .download-btn {
+            position: absolute;
+            top: 0.75rem;
+            right: 0.75rem;
+            background: rgba(99, 102, 241, 0.9);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 0.5rem 1rem;
+            font-size: 0.875rem;
+            cursor: pointer;
+            opacity: 0;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .gallery-item:hover .download-btn {
+            opacity: 1;
+        }
+
+        .download-btn:hover {
+            background: rgba(99, 102, 241, 1);
+            transform: scale(1.05);
+        }
+
+        /* Stats Section */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, var(--surface) 0%, rgba(148, 51, 234, 0.1) 100%);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(99, 102, 241, 0.2);
+            border-color: var(--primary);
+        }
+
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 1rem 0;
+        }
+
+        .stat-label {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Alerts */
+        .alert {
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            display: none;
+            align-items: center;
+            gap: 1rem;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .alert.show {
+            display: flex;
+        }
+
+        .alert-success {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            color: var(--success);
+        }
+
+        .alert-error {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            color: var(--error);
+        }
+
+        .alert-info {
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            color: var(--primary);
+        }
+
+        .alert-icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .form-section {
+                padding: 1.5rem;
+            }
+
+            .button-group {
+                flex-direction: column;
+            }
+
+            nav .container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-secondary);
+            border-top: 1px solid var(--border);
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--secondary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">OpenMoji Generator</div>
+            <div class="status-indicator">
+                <div class="status-dot" id="statusDot"></div>
+                <span id="statusText">Connecting...</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Hero -->
+        <div class="hero">
+            <h1>🎨 Professional Icon Generator</h1>
+            <p class="subtitle">Transform your ideas into beautiful custom icons using advanced AI technology</p>
+        </div>
+
+        <!-- Alerts -->
+        <div id="alert" class="alert"></div>
+
+        <!-- Main Content Grid -->
+        <div class="content-grid">
+            <!-- Form Section -->
+            <div class="form-section">
+                <h2 style="margin-bottom: 1.5rem; font-size: 1.5rem;">Create Your Icon</h2>
+
+                <form id="generationForm">
+                    <!-- Model Selection -->
+                    <div class="form-group">
+                        <label for="modelSelect">
+                            AI Model
+                        </label>
+                        <select id="modelSelect" name="model" required>
+                            <option value="sdxl">SDXL 1.0 (Recommended - Better Quality)</option>
+                            <option value="sd15">Stable Diffusion 1.5 (Faster)</option>
+                        </select>
+                    </div>
+
+                    <!-- Prompt Input -->
+                    <div class="form-group">
+                        <label for="prompt">
+                            Icon Description
+                            <span class="info">(e.g., "smiling face with heart eyes")</span>
+                        </label>
+                        <textarea
+                            id="prompt"
+                            placeholder="Describe the icon you want to generate... Be specific and creative!"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <!-- Number of Variations -->
+                    <div class="form-group">
+                        <label for="numImages">
+                            Number of Variations
+                        </label>
+                        <div class="slider-group">
+                            <input
+                                type="range"
+                                id="numImages"
+                                name="numImages"
+                                min="1"
+                                max="4"
+                                value="1"
+                            >
+                            <span class="slider-value" id="numImagesValue">1</span>
+                        </div>
+                    </div>
+
+                    <!-- Guidance Scale -->
+                    <div class="form-group">
+                        <label for="guidanceScale">
+                            Quality/Adherence to Description
+                        </label>
+                        <div class="slider-group">
+                            <input
+                                type="range"
+                                id="guidanceScale"
+                                name="guidanceScale"
+                                min="1"
+                                max="20"
+                                step="0.5"
+                                value="7.5"
+                            >
+                            <span class="slider-value" id="guidanceScaleValue">7.5</span>
+                        </div>
+                    </div>
+
+                    <!-- Inference Steps -->
+                    <div class="form-group">
+                        <label for="inferenceSteps">
+                            Generation Quality (more steps = better quality but slower)
+                        </label>
+                        <div class="slider-group">
+                            <input
+                                type="range"
+                                id="inferenceSteps"
+                                name="inferenceSteps"
+                                min="10"
+                                max="50"
+                                step="5"
+                                value="30"
+                            >
+                            <span class="slider-value" id="inferenceStepsValue">30</span>
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="button-group">
+                        <button type="submit" class="btn-primary" id="generateBtn">
+                            <span id="generateBtnText">✨ Generate Icon</span>
+                        </button>
+                        <button type="reset" class="btn-secondary">Clear</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Gallery Section -->
+            <div class="gallery-section">
+                <h2 class="gallery-title">Generated Icons</h2>
+                <div class="gallery-grid" id="galleryGrid">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">
+                            <div>No icons yet</div>
+                            <div style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.5rem;">Create your first icon above</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="stats-grid" id="statsGrid" style="display: none;">
+            <div class="stat-card">
+                <div class="stat-label">Total Generated</div>
+                <div class="stat-value" id="totalGenerated">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Generation Time</div>
+                <div class="stat-value" id="generationTime">—</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Device</div>
+                <div class="stat-value" id="deviceInfo">—</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="links">
+                <a href="/docs">API Documentation</a>
+                <a href="#" id="githubLink">View Source</a>
+            </div>
+            <p>&copy; 2024 OpenMoji Icon Generator | Powered by Stable Diffusion XL + LoRA</p>
+        </div>
+    </footer>
+
+    <script>
+        // ================================================================
+        // Configuration
+        // ================================================================
+        const API_BASE_URL = 'http://localhost:8000';
+        const POLL_INTERVAL = 2000;
+        let generationCount = 0;
+
+        // ================================================================
+        // DOM Elements
+        // ================================================================
+        const form = document.getElementById('generationForm');
+        const modelSelect = document.getElementById('modelSelect');
+        const promptInput = document.getElementById('prompt');
+        const numImagesInput = document.getElementById('numImages');
+        const guidanceScaleInput = document.getElementById('guidanceScale');
+        const inferenceStepsInput = document.getElementById('inferenceSteps');
+        const generateBtn = document.getElementById('generateBtn');
+        const galleryGrid = document.getElementById('galleryGrid');
+        const alertDiv = document.getElementById('alert');
+        const statusDot = document.getElementById('statusDot');
+        const statusText = document.getElementById('statusText');
+        const statsGrid = document.getElementById('statsGrid');
+        const totalGeneratedSpan = document.getElementById('totalGenerated');
+        const generationTimeSpan = document.getElementById('generationTime');
+        const deviceInfoSpan = document.getElementById('deviceInfo');
+
+        // ================================================================
+        // Slider Value Updates
+        // ================================================================
+        numImagesInput.addEventListener('input', (e) => {
+            document.getElementById('numImagesValue').textContent = e.target.value;
+        });
+
+        guidanceScaleInput.addEventListener('input', (e) => {
+            document.getElementById('guidanceScaleValue').textContent = e.target.value;
+        });
+
+        inferenceStepsInput.addEventListener('input', (e) => {
+            document.getElementById('inferenceStepsValue').textContent = e.target.value;
+        });
+
+        // ================================================================
+        // Utility Functions
+        // ================================================================
+        function showAlert(message, type = 'info') {
+            const iconMap = {
+                success: '✓',
+                error: '✕',
+                info: 'ℹ'
+            };
+
+            alertDiv.className = `alert show alert-${type}`;
+            alertDiv.innerHTML = `
+                <span class="alert-icon">${iconMap[type]}</span>
+                <span>${message}</span>
+            `;
+
+            if (type !== 'error') {
+                setTimeout(() => {
+                    alertDiv.classList.remove('show');
+                }, 5000);
+            }
+        }
+
+        async function checkHealth() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/health`);
+                const data = await response.json();
+
+                if (data.status === 'ready') {
+                    statusDot.className = 'status-dot';
+                    statusText.textContent = `Ready • ${data.device}`;
+                    generateBtn.disabled = false;
+                    deviceInfoSpan.textContent = data.device;
+                } else if (data.status === 'loading') {
+                    statusDot.className = 'status-dot loading';
+                    statusText.textContent = 'Loading Model...';
+                    generateBtn.disabled = true;
+                } else {
+                    statusDot.className = 'status-dot error';
+                    statusText.textContent = 'Error';
+                    generateBtn.disabled = true;
+                }
+            } catch (error) {
+                statusDot.className = 'status-dot error';
+                statusText.textContent = 'Disconnected';
+                generateBtn.disabled = true;
+                console.error('Health check failed:', error);
+            }
+        }
+
+        // ================================================================
+        // Form Submission
+        // ================================================================
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const prompt = promptInput.value.trim();
+            if (!prompt) {
+                showAlert('Please enter a description', 'error');
+                return;
+            }
+
+            generateBtn.disabled = true;
+            const originalText = generateBtn.innerHTML;
+            generateBtn.innerHTML = '<span id="generateBtnText">⏳ Generating...</span>';
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/generate`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        prompt: prompt,
+                        model: modelSelect.value,
+                        num_images: parseInt(numImagesInput.value),
+                        guidance_scale: parseFloat(guidanceScaleInput.value),
+                        num_inference_steps: parseInt(inferenceStepsInput.value),
+                    })
+                });
+
+                if (!response.ok) {
+                    const error = await response.json();
+                    throw new Error(error.detail || 'Generation failed');
+                }
+
+                const data = await response.json();
+
+                // Display generated images
+                displayImages(data.images);
+                generationCount += data.num_images;
+                totalGeneratedSpan.textContent = generationCount;
+                generationTimeSpan.textContent = `${data.generation_time}s`;
+                statsGrid.style.display = 'grid';
+
+                showAlert(`✓ Successfully generated ${data.num_images} icon(s) with ${data.model_type}!`, 'success');
+
+            } catch (error) {
+                console.error('Generation error:', error);
+                showAlert(`Error: ${error.message}`, 'error');
+            } finally {
+                generateBtn.disabled = false;
+                generateBtn.innerHTML = originalText;
+            }
+        });
+
+        // ================================================================
+        // Display Generated Images
+        // ================================================================
+        function displayImages(images) {
+            galleryGrid.innerHTML = '';
+
+            images.forEach((base64Image, index) => {
+                const item = document.createElement('div');
+                item.className = 'gallery-item';
+
+                const img = document.createElement('img');
+                img.src = `data:image/png;base64,${base64Image}`;
+                img.alt = `Generated icon ${index + 1}`;
+
+                const downloadBtn = document.createElement('button');
+                downloadBtn.className = 'download-btn';
+                downloadBtn.innerHTML = '⬇ Download';
+                downloadBtn.type = 'button';
+                downloadBtn.onclick = (e) => {
+                    e.preventDefault();
+                    downloadImage(base64Image, index);
+                };
+
+                item.appendChild(img);
+                item.appendChild(downloadBtn);
+                galleryGrid.appendChild(item);
+            });
+        }
+
+        // ================================================================
+        // Download Image
+        // ================================================================
+        function downloadImage(base64Image, index) {
+            const link = document.createElement('a');
+            link.href = `data:image/png;base64,${base64Image}`;
+            link.download = `openmoji_${Date.now()}_${index + 1}.png`;
+            link.click();
+        }
+
+        // ================================================================
+        // Initialization
+        // ================================================================
+        checkHealth();
+        setInterval(checkHealth, POLL_INTERVAL);
+    </script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimodal RAG System Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+        h3 {
+            color: #555;
+            margin-top: 20px;
+        }
+        .abstract {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        ul {
+            margin: 15px 0;
+            padding-left: 30px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #d63384;
+        }
+        .section {
+            margin: 30px 0;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+        .author {
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Multimodal Retrieval-Augmented Generation System for Financial and Academic Documents</h1>
+            <div class="author">Your Name</div>
+            <div class="author">Department of Computer Science | University Name</div>
+        </div>
+
+        <div class="abstract">
+            <strong>Abstract:</strong> This report documents the design and implementation of a multimodal Retrieval-Augmented Generation (RAG) pipeline constructed on top of the provided financial and academic PDF corpus. We describe the ingestion, chunking, embedding, retrieval, generation, and evaluation components, highlighting prompt engineering strategies such as Chain-of-Thought and Few-shot prompting for improved reasoning.
+        </div>
+
+        <div class="section">
+            <h2>1. Introduction</h2>
+            <p>This technical report documents two implemented tasks for the course assignment:</p>
+            <ul>
+                <li><strong>Task 1:</strong> A Multimodal Retrieval-Augmented Generation (RAG) system for financial and academic PDF documents. The system ingests PDFs, extracts text and images, builds vector indices, and answers user queries with evidence-grounded LLM responses.</li>
+                <li><strong>Task 2:</strong> A Semantic Product Search and Ranking pipeline that trains and serves models to rank products given natural language queries using multiple embedding strategies (TF-IDF, Word2Vec, BERT).</li>
+            </ul>
+            <p>We describe implementation details, training and evaluation, deployment as Streamlit web applications, and provide reproducible artifacts and prompts.</p>
+        </div>
+
+        <div class="section">
+            <h2>2. System Architecture</h2>
+            <p>The system is split into two related projects in the repository: a multimodal RAG pipeline (Task 1) under the top-level <code>src/</code> directory and a semantic product ranking project (Task 2) under <code>task2/</code>.</p>
+
+            <h3>2.1 Task 1: Multimodal RAG</h3>
+            <p>The RAG pipeline components are:</p>
+            <ul>
+                <li><strong>PDF ingestion and chunking:</strong> <code>src/chunker.py</code> and <code>src/data_loader.py</code> implement PDF text extraction and chunk creation. Each chunk carries metadata (source, page number, chunk id).</li>
+                <li><strong>OCR for images:</strong> Image regions are extracted and OCRed to produce <code>ocr_text</code> when relevant.</li>
+                <li><strong>Embedding:</strong> Text and image encoders are implemented in <code>src/embedder.py</code>. Sentence-transformers models are used for text; CLIP-style encoders are used for images.</li>
+                <li><strong>Vector storage:</strong> FAISS indices are built and saved under <code>artifacts/indices/</code> using <code>src/vector_store.py</code>.</li>
+                <li><strong>Retriever + Generator:</strong> <code>src/retriever.py</code> and <code>src/generator.py</code> implement retrieval and answer generation. The generator supports prompt strategies (Chain-of-Thought, few-shot, zero-shot) and logs all prompts to <code>reports/prompt_log.txt</code>.</li>
+                <li><strong>User interface:</strong> A Streamlit UI in <code>src/ui/app.py</code> that allows text/image queries and shows retrieved evidence and generated answers.</li>
+            </ul>
+
+            <h3>2.2 Task 2: Semantic Product Search</h3>
+            <p>Task 2 implements an end-to-end ranking pipeline located in <code>task2/</code> with the following components:</p>
+            <ul>
+                <li><strong>Data loading and preprocessing:</strong> <code>task2/src/data_loader.py</code> and <code>task2/src/preprocessing.py</code> combine product title and description, lowercase, remove stop words, and lemmatize.</li>
+                <li><strong>Embeddings:</strong> <code>task2/src/embeddings.py</code> supports TF-IDF (<code>sklearn</code>), Word2Vec (<code>gensim</code>), and BERT via <code>sentence-transformers</code> (lazy-loaded).</li>
+                <li><strong>Ranker models:</strong> <code>task2/src/model.py</code> contains <code>DenseRanker</code> (for TF-IDF/Word2Vec) and <code>SiameseBERTRanker</code> (for BERT).</li>
+                <li><strong>Trainer and evaluation:</strong> <code>task2/src/trainer.py</code> and <code>task2/src/metrics.py</code> handle training, early stopping, and ranking metrics (NDCG@K, MAP, Precision@K, Recall@K, F1@K).</li>
+                <li><strong>Web UI:</strong> A Streamlit app <code>task2/web_app/app.py</code> serves queries, precomputes product embeddings, and ranks products. The app loads saved embedding artifacts and model checkpoints.</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px; padding-top: 20px; border-top: 1px solid #ddd; color: #888;">
+            <p><em>Generated from report.tex - View the original LaTeX file for complete details</em></p>
+        </div>
+    </div>
+</body>
+</html>
